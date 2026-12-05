@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/RISHAB3514/DSA_questions/tree/master/0018-4sum) |
+| [0048-rotate-image](https://github.com/RISHAB3514/DSA_questions/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/RISHAB3514/DSA_questions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/RISHAB3514/DSA_questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/RISHAB3514/DSA_questions/tree/master/0169-majority-element) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/RISHAB3514/DSA_questions/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/RISHAB3514/DSA_questions/tree/master/0079-word-search) |
 ## Binary Search
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/RISHAB3514/DSA_questions/tree/master/0048-rotate-image) |
 | [0367-valid-perfect-square](https://github.com/RISHAB3514/DSA_questions/tree/master/0367-valid-perfect-square) |
 ## Database
 |  |
