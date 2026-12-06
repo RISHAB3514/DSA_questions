@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/RISHAB3514/DSA_questions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/RISHAB3514/DSA_questions/tree/master/0048-rotate-image) |
 | [0367-valid-perfect-square](https://github.com/RISHAB3514/DSA_questions/tree/master/0367-valid-perfect-square) |
 ## Database
