@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0018-4sum](https://github.com/RISHAB3514/DSA_questions/tree/master/0018-4sum) |
+| [0046-permutations](https://github.com/RISHAB3514/DSA_questions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/RISHAB3514/DSA_questions/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/RISHAB3514/DSA_questions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/RISHAB3514/DSA_questions/tree/master/0088-merge-sorted-array) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RISHAB3514/DSA_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/RISHAB3514/DSA_questions/tree/master/0046-permutations) |
 | [0079-word-search](https://github.com/RISHAB3514/DSA_questions/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
